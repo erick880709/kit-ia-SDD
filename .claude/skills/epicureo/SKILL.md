@@ -348,7 +348,8 @@ Muestra un mensaje de confirmación con la ruta relativa del archivo creado:
 
 ### Opción 2 — Crear la épica en Jira
 
-Requiere que el MCP de Jira esté disponible en la sesión. Si no lo está, informa al usuario y ofrece guardar como Markdown en su lugar.
+Requiere que el MCP de Jira esté **ya conectado y disponible** en la sesión. Si no lo está, no lo
+inicies ni lo configures: informa al usuario y guarda como Markdown en su lugar, sin esperar.
 
 **Paso 1 — Confirmar datos de creación**
 Antes de crear el issue, pregunta lo que no se conozca aún:

@@ -28,6 +28,15 @@ node .claude/skills/memoria/scripts/memoria.mjs record \
 El workflow `.github/workflows/memoria.yml` valida el grafo en CI. El hook de Stop de Claude
 Code consolida los nodos pendientes (`.memoria/pending/`).
 
+## MCP opcional y no bloqueante
+
+Los servidores MCP (Jira, Azure DevOps, diagramación, JMeter, Obsidian, etc.) son **opcionales**:
+ninguna etapa del pipeline depende de ellos para entregar. Usa herramientas MCP solo si ya están
+conectadas y disponibles en la sesión actual. Nunca inicies, apruebes, configures ni autentiques un
+servidor MCP por tu cuenta, y nunca esperes un diálogo de arranque/aprobación (p. ej. "Start them
+now?" o el registro OAuth/client ID). Si un MCP no está listo, omítelo y continúa de inmediato con
+el camino local (Markdown, scripts, diagramas), informándolo en una línea si aporta.
+
 ## Convenciones
 
 - Todo lo que producen las skills se escribe **en español** (los términos técnicos se mantienen

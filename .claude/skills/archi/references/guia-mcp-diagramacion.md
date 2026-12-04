@@ -4,7 +4,7 @@ Antes de generar **cualquier** diagrama en cualquiera de los tres casos (C4, sec
 
 ## Paso 1 — Verifica disponibilidad
 
-Usa `ToolSearch` con consultas como `"excalidraw"` y `"drawio"` / `"draw.io"` para ver si hay herramientas ya conectadas de estos servidores MCP en la sesión actual.
+Usa `ToolSearch` con consultas como `"excalidraw"` y `"drawio"` / `"draw.io"` para ver si hay herramientas ya conectadas de estos servidores MCP en la sesión actual. No desencadenes el arranque ni la aprobación de servidores MCP: solo comprueba lo ya disponible. Si el cliente muestra un diálogo de arranque/aprobación o autenticación (OAuth, client ID), omítelo y continúa con Mermaid/`.drawio` manual sin esperar.
 
 - **Si aparecen herramientas de `drawio-remoto`:** cárgalas y úsalas para crear/editar el diagrama de despliegue con iconografía oficial (el estilo de cada ícono sale siempre de `assets/iconos/catalogo_iconos_curado.json`, nunca de la paleta que proponga el MCP; `references/drawio-iconos-nube.md` describe el flujo).
 - **Si aparecen herramientas de `excalidraw-remoto`:** úsalas como generador complementario para diagramas más conceptuales/libres (C4, secuencia, ER) cuando el usuario prefiera un artefacto visual editable además del Mermaid embebido. El Mermaid dentro del `.md` **no se elimina** aunque uses Excalidraw — sigue siendo la versión portable/versionable que cualquiera puede abrir sin el MCP.

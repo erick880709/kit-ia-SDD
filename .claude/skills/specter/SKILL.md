@@ -54,6 +54,10 @@ Pregunta siempre al iniciar:
 Si el usuario escribe solo un nombre de archivo, asume `resources/functional/reqs/<nombre>.md`.
 Si el usuario ya proporcionó una fuente en su mensaje, úsala sin preguntar.
 
+El tablero (Jira/Azure DevOps) es **opcional**: si el usuario elige Jira pero no hay un MCP de Jira
+**ya conectado** en la sesión, no lo inicies ni lo configures por tu cuenta — ofrece la ruta Markdown
+y continúa sin bloquear (ver `references/mcp-boards.md`).
+
 ---
 
 ## Fase 1 — Discovery & Context

@@ -51,6 +51,8 @@ actualizar el work item (`automático` / `mostrarme antes` / `no`).
   `PROJ-123`, un enlace a un work item, "no tengo tablero"), si las herramientas de Jira/Azure DevOps
   ya están disponibles en la sesión (solo confirma el ID y la preferencia de actualización), o si el
   encargo es no interactivo (host, evaluación, pipeline): en ese caso no escribas en ningún tablero.
+- Si el cliente muestra diálogos de arranque/aprobación o autenticación de servidores MCP, no los
+  esperes ni los inicies: omítelos y continúa sin tablero (la conexión puede hacerse después).
 
 Al cerrar ([Paso 7](#7-actualizar-el-tablero-de-trabajo)) se comenta y se cambia el estado según el
 resultado. Guía completa, configuración, mapeo de estados y seguridad:

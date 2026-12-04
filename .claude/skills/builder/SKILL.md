@@ -70,6 +70,8 @@ item (`mostrarme antes`, `automático` o `no`).
   las herramientas del tablero ya están disponibles (solo confirma ID y preferencia),
   si `.builder/work-tracking.md` lo registra o si la sesión no es interactiva
   (headless, evaluación, CI, delegación): entonces no escribas en ningún tablero.
+- Si el cliente muestra diálogos de arranque/aprobación o autenticación de servidores MCP, no los
+  esperes ni los inicies: omítelos y continúa sin tablero (la conexión puede hacerse después).
 
 Configuración, lectura, mapeo de estados y seguridad: [tablero de trabajo por
 MCP](references/work-tracking-mcp.md).

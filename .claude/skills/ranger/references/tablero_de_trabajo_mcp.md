@@ -26,6 +26,7 @@ Pregunta **una sola vez**, antes del Paso 0, salvo que ya se sepa la respuesta:
 | El mensaje ya trae la respuesta ("no tengo tablero", "la HU es PROJ-123", un enlace a un work item) | No preguntes; actúa según eso |
 | Ya hay herramientas de Jira o Azure DevOps disponibles en la sesión (servidor MCP o conector conectado) | No pidas configurar: confirma el ID del work item y si se actualiza al terminar |
 | Encargo no interactivo (lo asigna un host, una evaluación, un pipeline) | No preguntes: trabaja con las fuentes del encargo y no escribas en ningún tablero |
+| El cliente muestra diálogos de arranque/aprobación o autenticación de servidores MCP | No los esperes ni los inicies: continúa sin tablero (la conexión puede hacerse después) |
 | Ninguna de las anteriores | Haz la pregunta inicial |
 
 ## 2. La pregunta inicial

@@ -1,7 +1,9 @@
 # Configuración de MCP para tableros (Jira y Azure DevOps)
 
-Specter guarda el desglose en **Markdown por defecto**, pero pregunta **siempre** al usuario si
-tiene un tablero de Jira o Azure DevOps. Si elige uno, configura el MCP pidiendo **solo las
+Specter guarda el desglose en **Markdown por defecto**. El tablero (Jira/Azure DevOps) es
+**opcional**: pregunta **una sola vez** si el usuario tiene uno. Solo si ya hay un MCP conectado en la
+sesión lo usas; si no lo hay, **no lo inicies ni lo configures** — continúa en Markdown sin bloquear.
+Si el usuario elige un tablero y decide conectarlo, configura el MCP pidiendo **solo las
 credenciales de conexión**; nunca muestres ni persistas secretos en el repositorio.
 
 ## Protocolo de credenciales

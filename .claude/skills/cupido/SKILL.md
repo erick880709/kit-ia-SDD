@@ -93,7 +93,10 @@ Si la carpeta `resources/functional/hu/` no existe o está vacía, confirma que 
 
 #### Opción B – Backlog en Jira (si `specter` subió las historias a Jira en vez de guardarlas como Markdown)
 
-Requiere MCP de Jira disponible. Pide al usuario la clave de la épica (ej. `PROJ-123`) si no la mencionó, y usa el MCP para listar sus issues hijos:
+Requiere que el MCP de Jira esté **ya conectado y disponible** en la sesión. Si no lo está, no lo
+inicies ni lo configures: ofrece la Opción A/C (o pegar el backlog) y continúa. Si está disponible,
+pide al usuario la clave de la épica (ej. `PROJ-123`) si no la mencionó, y usa el MCP para listar sus
+issues hijos:
 
 ```
 // search_issues con JQL: "parent = EPIC-KEY" o "'Epic Link' = EPIC-KEY"

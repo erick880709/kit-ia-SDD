@@ -454,6 +454,9 @@ en el código fuente del proyecto.
 
 Todas son opcionales. Sin ellas, las skills trabajan con los archivos de `resources/`.
 Las credenciales van siempre en variables de entorno, nunca en el repositorio.
+Las skills no inician, aprueban ni autentican servidores MCP por su cuenta: si un servidor no está
+ya conectado o muestra un diálogo de arranque/aprobación (p. ej. "Start them now?" u OAuth/client ID),
+lo omiten y continúan sin bloquear la entrega.
 
 | Integración | Skills | Para qué |
 |---|---|---|

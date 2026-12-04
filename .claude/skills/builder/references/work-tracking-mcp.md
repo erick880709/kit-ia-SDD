@@ -15,6 +15,7 @@ Una sola vez, antes del descubrimiento (paso 1), salvo que la respuesta ya exist
 | Hay herramientas de Jira/Azure DevOps disponibles en la sesión (servidor MCP o conector) | No pidas configurar; confirma el work item y la preferencia de actualización |
 | `.builder/work-tracking.md` registra el tablero o `ninguno` | Usa lo registrado |
 | La sesión no es interactiva (ejecución headless, evaluación con `TASK.md`, CI, otro agente que delega) | No preguntes ni escribas en ningún tablero; trabaja con las fuentes del encargo |
+| El cliente muestra diálogos de arranque/aprobación o autenticación de servidores MCP | No los esperes ni los inicies: continúa sin tablero (la conexión puede hacerse después) |
 | Ninguna de las anteriores | Haz la pregunta |
 
 La pregunta no reemplaza ni retrasa las preguntas materiales del cambio: si también

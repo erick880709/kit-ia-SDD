@@ -108,11 +108,18 @@ disposable output.
 MCP server is connected in the session; all fall back to the Markdown files in `resources/` when it isn't.
 Don't assume Jira is available — check for the MCP tools first and offer the Markdown path if absent.
 
+**MCP is optional and never blocking.** A skill may use MCP tools only when they are already connected and
+available in the current session. Never start, approve, configure, or authenticate an MCP server on your
+own, and never wait on an MCP prompt (e.g. "Start them now?", OAuth or client-ID dialogs). If an MCP server
+isn't ready, skip it silently and continue immediately with the local path (Markdown files, scripts,
+diagrams). The delivery must never depend on an MCP being available.
+
 ## Cloud deployment diagrams and MCP tooling in `archi`
 
 Before generating any diagram, `archi` checks whether the `excalidraw-remoto` and `drawio-remoto` MCP
-servers are connected; if not, it adds them to the user's MCP configuration and falls back to hand-authored
-Mermaid/`.drawio` for that run rather than blocking (a freshly-added MCP server needs a client
+servers are already connected. If they aren't, it does not start them or add them on its own: it may only
+propose the config block (with explicit user permission before touching any MCP file) and falls back to
+hand-authored Mermaid/`.drawio` for that run rather than blocking (a freshly-added MCP server needs a client
 reload/restart before its tools appear — see `archi/references/guia-mcp-diagramacion.md`).
 
 - **Caso A, no cloud provider specified:** `archi` generates three deployment diagrams (AWS, Azure, GCP)
